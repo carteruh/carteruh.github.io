@@ -1,3 +1,13 @@
+- id: robocommons
+  title: "RoboCommons: Open, Evolving Evaluation for Generalist Robot Policies"
+  authors_html: 'Yi Ru Wang<sup>*</sup>, <strong>Carter Ung</strong><sup>*</sup>, Evan Gubarev, Christopher Tan, Max Argus, Florian Shkurti, Homanga Bharadhwaj, Siddhartha Srinivasa<sup>&dagger;</sup>, Dieter Fox<sup>&dagger;</sup> <br><small><sup>*</sup>Equal contribution &nbsp; <sup>&dagger;</sup>Equal advising</small>'
+  venue: '<span class="venue-status">Upcoming</span>'
+  badge: ""
+  highlight: true
+  thumb: "/images/robocommons_overview.jpg"
+  links: {}
+  teaser: "RoboCommons curates new scenes and tasks across multiple frameworks."
+
 - id: roboplayground
   title: "RoboPlayground: Democratizing Robotic Evaluation through Structured Physical Domains"
   authors_html: 'Yi Ru Wang<sup>*</sup>, <strong>Carter Ung</strong><sup>*</sup>, Evan Gubarev, Christopher Tan, Siddhartha Srinivasa<sup>&dagger;</sup>, Dieter Fox<sup>&dagger;</sup> <br><small><sup>*</sup>Equal contribution &nbsp; <sup>&dagger;</sup>Equal advising</small>'
@@ -9,7 +19,7 @@
   links:
     paper: "https://arxiv.org/pdf/2604.05226"
     project: "https://roboplayground.github.io/"
-  teaser: ""
+  teaser: "Anyone can author reproducible manipulation tasks in natural language, exposing policy failures that fixed benchmarks miss."
 
 - id: roboeval25
   title: "RoboEval: Where Robotic Manipulation Meets Structured and Scalable Evaluation"
